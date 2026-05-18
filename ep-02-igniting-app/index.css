@@ -1,0 +1,22 @@
+#heading {
+  color: red;
+  font-style: italic;
+}
+
+.nonReact {
+  background-color: rgb(15, 15, 15);
+  color: antiquewhite;
+  border-radius: 12px;
+  border: 2px solid rgb(150, 125, 125);
+  text-align: center;
+  font-weight: 700;
+}
+
+.originalText {
+  background-color: blanchedalmond;
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 16px;
+  color: blueviolet;
+  line-height: 120%;
+}

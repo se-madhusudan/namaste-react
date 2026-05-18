@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Namaste React</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <div class="nonReact">
+    <p>Not controlled by React</p>
+  </div>
+
+  <div id="root">
+    <p class="originalText">Initially these content will be visible on the page.</p>
+    <p class="originalText">Later on will be replaced by the rendered react element.</p>
+    <p class="originalText">Whatever is inside root will be replaced by the rendered react element.</p>
+  </div>
+
+  <div class="nonReact">
+    <p>Not controlled by React</p>
+  </div>
+
+  <script type="module" src="./App.js"></script>
+</body>
+</html>
+
+<!--
+  Flow of execution:
+  -------------------
+  1. The browser parses and renders the HTML line by line.
+  2. The initial contents inside the #root element are displayed on the page.
+  3. The React and ReactDOM libraries are loaded.
+  4. The App.js script is loaded and executed line by line.
+  5. The root.render() call converts the React element(s) into actual HTML elements and replaces everything inside the #root element with them.
+-->

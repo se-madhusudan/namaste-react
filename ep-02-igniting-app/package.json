@@ -1,0 +1,29 @@
+{
+  "name": "ep-02-igniting-app",
+  "version": "1.0.0",
+  "description": "igniting react app using parcel",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/se-madhusudan/namaste-react.git"
+  },
+  "keywords": [],
+  "author": "Madhusudan Kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/se-madhusudan/namaste-react/issues"
+  },
+  "homepage": "https://github.com/se-madhusudan/namaste-react#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "browserlist": [
+    "last 2 versions"
+  ]
+}
